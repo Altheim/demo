@@ -1,0 +1,504 @@
+{
+    "logs": [
+      {
+        "service": "auth-service",
+        "level": "WARN",
+        "msg": "Something happened in auth-service process ID 9245"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 5058"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 4429"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "WARN",
+        "msg": "Something happened in db-shard-01 process ID 6913"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 1493"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 6394"
+      },
+      {
+        "service": "frontend-api",
+        "level": "DEBUG",
+        "msg": "Something happened in frontend-api process ID 9411"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 2286"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 7848"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 4173"
+      },
+      {
+        "service": "auth-service",
+        "level": "DEBUG",
+        "msg": "Something happened in auth-service process ID 1824"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 9543"
+      },
+      {
+        "service": "auth-service",
+        "level": "INFO",
+        "msg": "Something happened in auth-service process ID 7199"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 8397"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 9921"
+      },
+      {
+        "service": "auth-service",
+        "level": "INFO",
+        "msg": "Something happened in auth-service process ID 7449"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 6382"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "WARN",
+        "msg": "Something happened in db-shard-01 process ID 1851"
+      },
+      {
+        "service": "frontend-api",
+        "level": "ERROR",
+        "msg": "Something happened in frontend-api process ID 5706"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 2078"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "ERROR",
+        "msg": "Something happened in db-shard-01 process ID 8310"
+      },
+      {
+        "service": "auth-service",
+        "level": "ERROR",
+        "msg": "Something happened in auth-service process ID 3464"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 5438"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 8423"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 9638"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 6359"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 1985"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 1187"
+      },
+      {
+        "service": "auth-service",
+        "level": "INFO",
+        "msg": "Something happened in auth-service process ID 6719"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 4992"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "ERROR",
+        "msg": "Something happened in db-shard-01 process ID 9992"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 7115"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 7332"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 8814"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 5197"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 1375"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "WARN",
+        "msg": "Something happened in db-shard-01 process ID 1087"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 3114"
+      },
+      {
+        "service": "auth-service",
+        "level": "ERROR",
+        "msg": "Something happened in auth-service process ID 1512"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "WARN",
+        "msg": "Something happened in db-shard-01 process ID 5574"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 4291"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 9600"
+      },
+      {
+        "service": "frontend-api",
+        "level": "ERROR",
+        "msg": "Something happened in frontend-api process ID 8765"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 4619"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 2918"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 1038"
+      },
+      {
+        "service": "frontend-api",
+        "level": "DEBUG",
+        "msg": "Something happened in frontend-api process ID 2423"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 5492"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 2539"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 5623"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "ERROR",
+        "msg": "Something happened in payment-gateway process ID 1632"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 8571"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 3530"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 6890"
+      },
+      {
+        "service": "auth-service",
+        "level": "WARN",
+        "msg": "Something happened in auth-service process ID 4788"
+      },
+      {
+        "service": "frontend-api",
+        "level": "ERROR",
+        "msg": "Something happened in frontend-api process ID 1641"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 9179"
+      },
+      {
+        "service": "auth-service",
+        "level": "WARN",
+        "msg": "Something happened in auth-service process ID 3056"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 2450"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "ERROR",
+        "msg": "Something happened in db-shard-01 process ID 9772"
+      },
+      {
+        "service": "auth-service",
+        "level": "ERROR",
+        "msg": "Something happened in auth-service process ID 4986"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "ERROR",
+        "msg": "Something happened in db-shard-01 process ID 4072"
+      },
+      {
+        "service": "auth-service",
+        "level": "DEBUG",
+        "msg": "Something happened in auth-service process ID 6079"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 2508"
+      },
+      {
+        "service": "frontend-api",
+        "level": "ERROR",
+        "msg": "Something happened in frontend-api process ID 3722"
+      },
+      {
+        "service": "auth-service",
+        "level": "DEBUG",
+        "msg": "Something happened in auth-service process ID 3958"
+      },
+      {
+        "service": "auth-service",
+        "level": "DEBUG",
+        "msg": "Something happened in auth-service process ID 1990"
+      },
+      {
+        "service": "frontend-api",
+        "level": "WARN",
+        "msg": "Something happened in frontend-api process ID 2667"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 7577"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 5994"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 1235"
+      },
+      {
+        "service": "frontend-api",
+        "level": "ERROR",
+        "msg": "Something happened in frontend-api process ID 3773"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "ERROR",
+        "msg": "Something happened in db-shard-01 process ID 1120"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "ERROR",
+        "msg": "Something happened in payment-gateway process ID 4040"
+      },
+      {
+        "service": "auth-service",
+        "level": "INFO",
+        "msg": "Something happened in auth-service process ID 8754"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "ERROR",
+        "msg": "Something happened in db-shard-01 process ID 6852"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 2968"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "ERROR",
+        "msg": "Something happened in payment-gateway process ID 7039"
+      },
+      {
+        "service": "auth-service",
+        "level": "WARN",
+        "msg": "Something happened in auth-service process ID 5330"
+      },
+      {
+        "service": "frontend-api",
+        "level": "DEBUG",
+        "msg": "Something happened in frontend-api process ID 4134"
+      },
+      {
+        "service": "frontend-api",
+        "level": "INFO",
+        "msg": "Something happened in frontend-api process ID 8992"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 1075"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 9990"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 8847"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 5074"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 4236"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "WARN",
+        "msg": "Something happened in payment-gateway process ID 7175"
+      },
+      {
+        "service": "auth-service",
+        "level": "WARN",
+        "msg": "Something happened in auth-service process ID 8774"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 3219"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "INFO",
+        "msg": "Something happened in payment-gateway process ID 6849"
+      },
+      {
+        "service": "auth-service",
+        "level": "DEBUG",
+        "msg": "Something happened in auth-service process ID 6716"
+      },
+      {
+        "service": "frontend-api",
+        "level": "ERROR",
+        "msg": "Something happened in frontend-api process ID 2623"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "ERROR",
+        "msg": "Something happened in payment-gateway process ID 3261"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 5078"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "WARN",
+        "msg": "Something happened in db-shard-01 process ID 9442"
+      },
+      {
+        "service": "payment-gateway",
+        "level": "DEBUG",
+        "msg": "Something happened in payment-gateway process ID 5198"
+      },
+      {
+        "service": "auth-service",
+        "level": "INFO",
+        "msg": "Something happened in auth-service process ID 9261"
+      },
+      {
+        "service": "db-shard-01",
+        "level": "INFO",
+        "msg": "Something happened in db-shard-01 process ID 1281"
+      },
+      {
+        "service": "frontend-api",
+        "level": "DEBUG",
+        "msg": "Something happened in frontend-api process ID 4795"
+      },
+      {
+        "service": "auth-service",
+        "level": "DEBUG",
+        "msg": "Something happened in auth-service process ID 5570"
+      }
+    ]
+  }

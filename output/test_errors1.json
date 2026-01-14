@@ -1,0 +1,8 @@
+{
+  "error_stats": {
+    "auth": 1,
+    "cache": 1,
+    "payment": 1
+  },
+  "total_errors": 3
+}

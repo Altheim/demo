@@ -1,0 +1,10 @@
+{
+  "error_stats": {
+    "service0": 8,
+    "service1": 8,
+    "service2": 8,
+    "service3": 8,
+    "service4": 8
+  },
+  "total_errors": 40
+}

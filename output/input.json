@@ -1,0 +1,9 @@
+{
+  "error_stats": {
+    "auth-service": 3,
+    "db-shard-01": 6,
+    "frontend-api": 6,
+    "payment-gateway": 4
+  },
+  "total_errors": 19
+}

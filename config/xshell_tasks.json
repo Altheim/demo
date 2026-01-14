@@ -1,0 +1,23 @@
+{
+  "xshell_path": "E:/softsware/xshell/Xshell.exe",
+  "tasks": [
+    {
+      "name": "task-192.168.8.122",
+      "session_file": "C:/Users/zhan/Documents/NetSarang Computer/8/Xshell/Sessions/192.168.8.122.xsh",
+      "run_cmd": "cd /home/iv/Algo_new/ZhanWenPeng/ComfyUI-20251127/ && export https_proxy='http://192.168.8.67:7890/' && CUDA_VISIBLE_DEVICES=1 122v_new/bin/python main.py --listen --port 8200",
+      "title_keywords": ["192.168.8.122", "xshell"],
+      "wait_after_launch_sec": 3,
+      "focus_timeout_sec": 10,
+      "post_cmd_delay_sec": 0.3
+    },
+    {
+        "name": "task-192.168.8.67",
+        "session_file": "C:/Users/zhan/Documents/NetSarang Computer/8/Xshell/Sessions/192.168.8.67.xsh",
+        "run_cmd": "cd /home/iv/Algo_new/ZhanWenPeng/ComfyUI/ && export https_proxy='http://192.168.8.67:7890/' && source venv67/bin/activate && CUDA_VISIBLE_DEVICES=6 python main.py --listen --port 8200",
+        "title_keywords": ["192.168.8.67", "xshell"],
+        "wait_after_launch_sec": 3,
+        "focus_timeout_sec": 10,
+        "post_cmd_delay_sec": 0.3
+      }
+  ]
+}

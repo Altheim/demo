@@ -1,0 +1,7 @@
+{
+  "error_stats": {
+    "auth": 1,
+    "billing": 2
+  },
+  "total_errors": 3
+}
